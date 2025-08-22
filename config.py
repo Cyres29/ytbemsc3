@@ -7,20 +7,20 @@ from pyrogram import filters
 load_dotenv()
 
 # ───── Basic Bot Configuration ───── #
-API_ID = int(getenv("API_ID"))
-API_HASH = getenv("API_HASH")
-BOT_TOKEN = getenv("BOT_TOKEN")
+API_ID = int(getenv("API_ID","28806995"))
+API_HASH = getenv("API_HASH","5b8ad8084027efd99c5a522fe655d682")
+BOT_TOKEN = getenv("BOT_TOKEN","7920060475:AAHaH3y02vsKU8x5jqTtaWKPOxLdnQ41D5M")
 
-OWNER_ID = int(getenv("OWNER_ID", 7044783841))
-OWNER_USERNAME = getenv("OWNER_USERNAME", "CertifiedCoder")
-BOT_USERNAME = getenv("BOT_USERNAME", "AnnieXRobot")
-BOT_NAME = getenv("BOT_NAME", "˹𝐀ɴɴɪᴇ ✘ 𝙼ᴜsɪᴄ˼ ♪")
-ASSUSERNAME = getenv("ASSUSERNAME", "musicxannie")
+OWNER_ID = int(getenv("OWNER_ID", "7481892530"))
+OWNER_USERNAME = getenv("OWNER_USERNAME", "@ZeusYardimix")
+BOT_USERNAME = getenv("BOT_USERNAME", "@youtubeVantecMusic_bot")
+BOT_NAME = getenv("BOT_NAME", "YouTubeMusic")
+ASSUSERNAME = getenv("ASSUSERNAME", "youtubemusic")
 EVALOP = list(map(int, getenv("EVALOP", "6797202080").split()))
 
 # ───── Mongo & Logging ───── #
-MONGO_DB_URI = getenv("MONGO_DB_URI")
-LOGGER_ID = int(getenv("LOGGER_ID", -1002014167331))
+MONGO_DB_URI = getenv("MONGO_DB_URI","mongodb+srv://mongoguess:guessmongo@cluster0.zcwklzz.mongodb.net/?retryWrites=true&w=majority")
+LOGGER_ID = int(getenv("LOGGER_ID", "-1003004320365"))
 
 # ───── Limits and Durations ───── #
 RESTART_INTERVAL = int(getenv("RESTART_INTERVAL", 86400))  # default 24 hours
@@ -33,7 +33,7 @@ TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", "5242880000"))
 # ───── Custom API Configs ───── #
 API_URL = getenv("API_URL") #optional
 API_KEY = getenv("API_KEY") #optional
-COOKIE_URL = getenv("COOKIE_URL") #necessary
+COOKIE_URL = getenv("COOKIE_URL","https://batbin.me/unboggy") #necessary
 DEEP_API = getenv("DEEP_API") #optional
 
 # ───── Heroku Configuration ───── #
@@ -61,7 +61,7 @@ SPOTIFY_CLIENT_ID = getenv("SPOTIFY_CLIENT_ID", "22b6125bfe224587b722d6815002db2
 SPOTIFY_CLIENT_SECRET = getenv("SPOTIFY_CLIENT_SECRET", "c9c63c6fbf2f467c8bc68624851e9773")
 
 # ───── Session Strings ───── #
-STRING1 = getenv("STRING_SESSION")
+STRING1 = getenv("STRING_SESSION","BABNbLcABiJs-X7Drc91saTN5XNACMfkKGvFw6WJkT9JZIO4y8qVl6kSxyZ0yVI8je1eDcnToI434raL7K4T-04TUzcndBXvGHuetZSxji-hngTDOk-wpCkIDhU6SW4w2fUHMbGFxJcK38PfbYyG9aakodKez02ObYi5_I6qlTX21BktDfqs8X7Nvi-f3qpf_ndcZnUdHRrZk-3cU28mBJyrKlDsVMtegmXImfTAYcoXRq_8Io8ZHLeflIwSEr1fZlGPDbmZwy5GGAFE5jawwVkvx9cgf6fPHyOCPGxT_MuiYXnoZT2fJ3DH1e9oolJAkTr9WWwR_eMvSiRf7Pe91sn97q8d4QAAAAHm7mezAA")
 STRING2 = getenv("STRING_SESSION2")
 STRING3 = getenv("STRING_SESSION3")
 STRING4 = getenv("STRING_SESSION4")
